@@ -1,0 +1,1 @@
+Takes a list of stale SVG icon worktrees from a clipboard pipe, previews removals as a unified diff, and runs with zero external dependencies.
