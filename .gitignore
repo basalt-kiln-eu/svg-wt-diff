@@ -1,0 +1,9 @@
+# local ignores - basalt-kiln-eu
+*.swp
+.env.*.local
+tmp/
+.direnv/
+dist/
+.idea/
+*.log
+.DS_Store
